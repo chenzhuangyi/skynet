@@ -1,0 +1,39 @@
+09/09/25 06:14:31.89 [:00000002] LAUNCH snlua bootstrap
+09/09/25 06:14:31.89 [:00000002] lua loader error : ./lualib/preload.lua:1: module 'skynet' not found:
+	no field package.preload['skynet']
+	no file './lualib/skynet.lua'
+	no file './lualib/skynet/init.lua'
+	no file './luaclib/skynet.so'
+stack traceback:
+	[C]: in function 'require'
+	./lualib/preload.lua:1: in local 'f'
+	../skynet/lualib/loader.lua:44: in main chunk
+09/09/25 06:14:31.89 [:00000002] KILL self
+09/09/25 06:32:27.20 [:00000002] LAUNCH snlua bootstrap
+09/09/25 06:32:27.21 [:00000003] LAUNCH snlua launcher
+09/09/25 06:32:27.21 [:00000004] LAUNCH snlua cdummy
+09/09/25 06:32:27.21 [:00000005] LAUNCH harbor 0 4
+09/09/25 06:32:27.21 [:00000006] LAUNCH snlua datacenterd
+09/09/25 06:32:27.21 [:00000007] LAUNCH snlua service_mgr
+09/09/25 06:32:27.21 [:00000008] LAUNCH snlua main
+09/09/25 06:32:27.21 [:00000008] Hello Skynet!
+09/09/25 06:32:27.21 [:00000002] KILL self
+09/09/25 06:32:27.31 [:00000008] Exit skynet
+09/09/25 06:32:27.31 [:00000008] lua call [0 to :8 : 2 msgsz = 0] error : [31m../skynet/lualib/skynet.lua:988: ../skynet/lualib/skynet.lua:452: ./service/main.lua:8: attempt to call a nil value (field 'abort')
+stack traceback:
+	./service/main.lua:8: in upvalue 'f'
+	../skynet/lualib/skynet.lua:375: in function <../skynet/lualib/skynet.lua:374>
+stack traceback:
+	[C]: in function 'assert'
+	../skynet/lualib/skynet.lua:988: in function 'skynet.dispatch_message'[0m
+09/09/25 06:33:56.55 [:00000002] LAUNCH snlua bootstrap
+09/09/25 06:33:56.56 [:00000003] LAUNCH snlua launcher
+09/09/25 06:33:56.56 [:00000004] LAUNCH snlua cdummy
+09/09/25 06:33:56.56 [:00000005] LAUNCH harbor 0 4
+09/09/25 06:33:56.56 [:00000006] LAUNCH snlua datacenterd
+09/09/25 06:33:56.56 [:00000007] LAUNCH snlua service_mgr
+09/09/25 06:33:56.56 [:00000008] LAUNCH snlua main
+09/09/25 06:33:56.56 [:00000008] Hello Skynet!
+09/09/25 06:33:56.56 [:00000002] KILL self
+09/09/25 06:33:56.66 [:00000008] Exit skynet
+09/09/25 06:33:56.66 [:00000008] KILL self

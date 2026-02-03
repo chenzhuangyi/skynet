@@ -1,0 +1,13 @@
+$ python3 scripts/generate_ppt.py --output outputs/claude-code-productivity.pptx --log outputs/skill-invocation.log
+[skill] python-pptx 1.0.2
+[step] add title slide
+[step] add slide: 为什么需要生产力跃迁
+[step] add slide: Claude Code 的核心能力
+[step] add slide: 端到端工作流
+[step] add slide: 高频提效场景
+[step] add slide: 协作与质量提升
+[step] add slide: 可量化收益
+[step] add slide: 落地路径
+[step] add slide: 注意事项
+[step] add slide: 总结
+[done] saved: /workspace/outputs/claude-code-productivity.pptx
